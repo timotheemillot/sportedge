@@ -1,0 +1,17 @@
+{
+  "name": "sportedge",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"scripts\\start-server.cmd\" \"scripts\\start-client.cmd\"",
+    "build": "scripts\\build-client.cmd",
+    "start": "scripts\\start-server.cmd"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
