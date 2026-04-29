@@ -4,3 +4,7 @@ client/dist
 server/data
 .DS_Store
 Thumbs.db
+
+.idea
+.npm-cache
+.tmp-edge-profile-360-1777478478725
